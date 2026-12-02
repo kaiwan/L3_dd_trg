@@ -42,7 +42,8 @@ Practically, **it's important that, bare minimum, you try out in a hands-on mann
 
 #### Embedded board (SBC) and other hardware
 
-Though not mandatory, it will help tremendously if you have matching (or close) hardware to what will be taught and demonstrated during the course, thus allowing you to get an awesome hands-on experience:
+Though not mandatory, it will help tremendously if you have matching (or close) hardware to what will be taught and demonstrated during the course, thus allowing you to get an awesome hands-on experience. Do note that the hardware online retailers shown here are India-biased, you can of course source the equivalent from wherever. (Of course, you'll understand that we have no relationship with and can't provide any kind of guarantee on the vendors mentioned here.)
+
 An embedded target board, a **Single Board Computer (SBC)**; *any one of these is fine*:
   - **Raspberry Pi** (any model: Pi Zero, 3B, 4 or 5) ; f.e., [Buy Raspberry Pi  Model 4B](https://robu.in/product/raspberry-pi-4-model-b-with-2-gb-ram/?gad_source=1&gad_campaignid=19974686076&gclid=CjwKCAiA95fLBhBPEiwATXUsxEPqE-CULNrikSsWpAHbdnJgmfJ0pPNGYA_uCGqKIH8Nauk-EQSxnBoCjSkQAvD_BwE)
   
@@ -50,13 +51,13 @@ An embedded target board, a **Single Board Computer (SBC)**; *any one of these i
 
   [Detailed Guide: Getting started with your Raspberry Pi](https://www.raspberrypi.com/documentation/computers/getting-started.html)
   
-  - **TI BeagleBone Black (Aarch32)** [Buy](https://robu.in/product/beaglebone-black-rev-c/?gad_source=1&gad_campaignid=17413441824&gclid=CjwKCAiA95fLBhBPEiwATXUsxMBen3ml-z1AWmhhFxl0BkPgq2geHqvOff2-EQH0ta5qzO8G78emdRoCyfAQAvD_BwE)
+  - **TI BeagleBone Black (AArch32)** [Buy](https://robu.in/product/beaglebone-black-rev-c/?gad_source=1&gad_campaignid=17413441824&gclid=CjwKCAiA95fLBhBPEiwATXUsxMBen3ml-z1AWmhhFxl0BkPgq2geHqvOff2-EQH0ta5qzO8G78emdRoCyfAQAvD_BwE)
  
   <img src="img/ti-bbb.png" alt="TI BBB" width="300">
 
   [TI Beagle boards: Getting Started Guides](https://www.beagleboard.org/getting-started)
   
-  - **TI PocketBeagle 2 (Aarch64)** [Buy](https://robu.in/product/beagleboard-pocketbeagle-2-p-n-102110780-sbc/?gad_source=1&gad_campaignid=17413441824&gclid=CjwKCAiA95fLBhBPEiwATXUsxC0lj6wPSNFyrJQlmac1IU_W5oXRubSN9JsVNIJYsStA5iP3EV6YhhoC1Q8QAvD_BwE)
+  - **TI PocketBeagle 2 (AArch64)** [Buy](https://robu.in/product/beagleboard-pocketbeagle-2-p-n-102110780-sbc/?gad_source=1&gad_campaignid=17413441824&gclid=CjwKCAiA95fLBhBPEiwATXUsxC0lj6wPSNFyrJQlmac1IU_W5oXRubSN9JsVNIJYsStA5iP3EV6YhhoC1Q8QAvD_BwE)
   
   <img src="img/ti-pocketbgl2.png" alt="TI PocketBeagle 2" width="300">
 
@@ -69,7 +70,8 @@ You will learn to write Linux device drivers for these sensors/devices (among ot
   <img src="img/dht20.png" alt="DHT22" width="150">
 - [OLED SSD1306 display module](https://robu.in/product/0-96-inch-yellow-yellow-blue-oled-lcd-led-display-module/#tab-specification)
   <img src="img/ssd1306_oled.png" alt="SSD1306 OLED" width="150">
-        
+- [One example of an ADXL345 Accelerometer with a Grove connector](https://www.pandabyte.in/product-page/accelerometer-adxl345-grove-compatible)  
+        <img src="img/adxl345-grove.png" alt="ADXL345 accel" width="150">
 - [USB Wireless laser presenter (input driver for it’s buttons)](https://www.amazon.in/rts-2019-2020-Presenter-Powerpoint-Controller/dp/B07XZJ93MG/ref=asc_df_B07XZJ93MG?mcid=ec02fb9f13d23bedad780ba82eee7176&tag=googleshopdes-21&linkCode=df0&hvadid=709855510680&hvpos=&hvnetw=g&hvrand=9907410614774729867&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9061995&hvtargid=pla-836869392441&psc=1&gad_source=1)
   <img src="img/laser_presenter.png" alt="laser presenter" width="200">
 - Breadboard, jumper wires, a few LEDs, a pushbutton or two, 1k resistor.

@@ -70,7 +70,7 @@ You will learn to write Linux device drivers for these sensors/devices (among ot
   <img src="img/dht20.png" alt="DHT22" width="150">
 - [OLED SSD1306 display module](https://robu.in/product/0-96-inch-yellow-yellow-blue-oled-lcd-led-display-module/#tab-specification)
   <img src="img/ssd1306_oled.png" alt="SSD1306 OLED" width="150">
-- [One example of an ADXL345 Accelerometer with a Grove connector](https://www.pandabyte.in/product-page/accelerometer-adxl345-grove-compatible)  
+- [One example of an ADXL345 3-axis digital Accelerometer with a Grove connector](https://www.digikey.in/en/products/detail/m5stack-technology-co-ltd/U095/13913931)
         <img src="img/adxl345-grove.png" alt="ADXL345 accel" width="150">
 - [USB Wireless laser presenter (input driver for it’s buttons)](https://www.amazon.in/rts-2019-2020-Presenter-Powerpoint-Controller/dp/B07XZJ93MG/ref=asc_df_B07XZJ93MG?mcid=ec02fb9f13d23bedad780ba82eee7176&tag=googleshopdes-21&linkCode=df0&hvadid=709855510680&hvpos=&hvnetw=g&hvrand=9907410614774729867&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9061995&hvtargid=pla-836869392441&psc=1&gad_source=1)
   <img src="img/laser_presenter.png" alt="laser presenter" width="200">
